@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/harshsingh0704/DSA-Practice/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/harshsingh0704/DSA-Practice/tree/master/0172-factorial-trailing-zeroes) |
 | [0224-basic-calculator](https://github.com/harshsingh0704/DSA-Practice/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/harshsingh0704/DSA-Practice/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/harshsingh0704/DSA-Practice/tree/master/0263-ugly-number) |
 | [0282-expression-add-operators](https://github.com/harshsingh0704/DSA-Practice/tree/master/0282-expression-add-operators) |
 | [0292-nim-game](https://github.com/harshsingh0704/DSA-Practice/tree/master/0292-nim-game) |
@@ -548,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/harshsingh0704/DSA-Practice/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/harshsingh0704/DSA-Practice/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/harshsingh0704/DSA-Practice/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/harshsingh0704/DSA-Practice/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/harshsingh0704/DSA-Practice/tree/master/0476-number-complement) |
 | [0526-beautiful-arrangement](https://github.com/harshsingh0704/DSA-Practice/tree/master/0526-beautiful-arrangement) |
@@ -586,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/harshsingh0704/DSA-Practice/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/harshsingh0704/DSA-Practice/tree/master/0044-wildcard-matching) |
 | [0224-basic-calculator](https://github.com/harshsingh0704/DSA-Practice/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/harshsingh0704/DSA-Practice/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/harshsingh0704/DSA-Practice/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/harshsingh0704/DSA-Practice/tree/master/0342-power-of-four) |
 | [3483-unique-3-digit-even-numbers](https://github.com/harshsingh0704/DSA-Practice/tree/master/3483-unique-3-digit-even-numbers) |
