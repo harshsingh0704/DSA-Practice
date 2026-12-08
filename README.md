@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/harshsingh0704/DSA-Practice/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/harshsingh0704/DSA-Practice/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/harshsingh0704/DSA-Practice/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/harshsingh0704/DSA-Practice/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/harshsingh0704/DSA-Practice/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/harshsingh0704/DSA-Practice/tree/master/0172-factorial-trailing-zeroes) |
 | [0224-basic-calculator](https://github.com/harshsingh0704/DSA-Practice/tree/master/0224-basic-calculator) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/harshsingh0704/DSA-Practice/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/harshsingh0704/DSA-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/harshsingh0704/DSA-Practice/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/harshsingh0704/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
@@ -715,4 +717,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/harshsingh0704/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/harshsingh0704/DSA-Practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
