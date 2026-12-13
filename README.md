@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/harshsingh0704/DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/harshsingh0704/DSA-Practice/tree/master/0877-stone-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/harshsingh0704/DSA-Practice/tree/master/1248-count-number-of-nice-subarrays) |
+| [1819-number-of-different-subsequences-gcds](https://github.com/harshsingh0704/DSA-Practice/tree/master/1819-number-of-different-subsequences-gcds) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshsingh0704/DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/harshsingh0704/DSA-Practice/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/harshsingh0704/DSA-Practice/tree/master/2409-count-days-spent-together) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/harshsingh0704/DSA-Practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1672-richest-customer-wealth](https://github.com/harshsingh0704/DSA-Practice/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/harshsingh0704/DSA-Practice/tree/master/1732-find-the-highest-altitude) |
+| [1819-number-of-different-subsequences-gcds](https://github.com/harshsingh0704/DSA-Practice/tree/master/1819-number-of-different-subsequences-gcds) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/harshsingh0704/DSA-Practice/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/harshsingh0704/DSA-Practice/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshsingh0704/DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/harshsingh0704/DSA-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/harshsingh0704/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/harshsingh0704/DSA-Practice/tree/master/0992-subarrays-with-k-different-integers) |
+| [1819-number-of-different-subsequences-gcds](https://github.com/harshsingh0704/DSA-Practice/tree/master/1819-number-of-different-subsequences-gcds) |
 ## Two Pointers
 |  |
 | ------- |
@@ -604,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/harshsingh0704/DSA-Practice/tree/master/0204-count-primes) |
+| [1819-number-of-different-subsequences-gcds](https://github.com/harshsingh0704/DSA-Practice/tree/master/1819-number-of-different-subsequences-gcds) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshsingh0704/DSA-Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/harshsingh0704/DSA-Practice/tree/master/2413-smallest-even-multiple) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/harshsingh0704/DSA-Practice/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
@@ -745,4 +749,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/harshsingh0704/DSA-Practice/tree/master/0204-count-primes) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1819-number-of-different-subsequences-gcds](https://github.com/harshsingh0704/DSA-Practice/tree/master/1819-number-of-different-subsequences-gcds) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1819-number-of-different-subsequences-gcds](https://github.com/harshsingh0704/DSA-Practice/tree/master/1819-number-of-different-subsequences-gcds) |
 <!---LeetCode Topics End-->
